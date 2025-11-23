@@ -1,0 +1,41 @@
+project_id = "iuoezwzsptxzcwadgdqd"
+
+[functions.sixt-booking]
+verify_jwt = false
+
+[functions.sixt-options]
+verify_jwt = false
+
+[functions.sixt-assign]
+verify_jwt = false
+
+[functions.sixt-complete]
+verify_jwt = false
+
+[functions.sixt-car-control]
+verify_jwt = false
+
+[functions.booking-recommendations]
+verify_jwt = false
+
+[functions.cleanup-bookings]
+verify_jwt = false
+
+[functions.get-mapbox-token]
+verify_jwt = false
+
+[functions.get-pois]
+verify_jwt = false
+
+[functions.get-weather]
+verify_jwt = false
+
+[functions.voice-chat]
+verify_jwt = false
+
+[functions.enrich-luxury-vehicles]
+verify_jwt = false
+
+[functions.elevenlabs-token]
+verify_jwt = false
+
